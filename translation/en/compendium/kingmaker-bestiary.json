@@ -254,12 +254,7 @@
         },
         "action->Forager": {
           "name": "Forager",
-          "description": "<p>While using Survival to @UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsist}, if the tracker rolls a failure or a critical failure, they get a success instead. If the tracker rolls a success, they can provide food for 16 additional creatures that eat about as much as a human, or 32 creatures on a critical success.</p>",
-          "rules": {
-            "0": {
-              "text": "While using Survival to Subsist, if you roll any result worse than a success, you get a success. You can also provide subsistence living for multiple creatures."
-            }
-          }
+          "description": "<p>While using Survival to [[/act subsist skill=survival]], if the tracker rolls a failure or a critical failure, they get a success instead. If the tracker rolls a success, they can provide food for 16 additional creatures that eat about as much as a human, or 32 creatures on a critical success.</p>"
         },
         "action->Forest Walker": {
           "name": "Forest Walker",
@@ -354,6 +349,9 @@
         "consumable->Elixir of Life (Moderate)": {
           "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.c21stU5rhN4F2fZl]\n<p><strong>Activate</strong> <span class=\"action-glyph\">A</span> Interact</p>\n<p>Elixirs of life accelerate a living creature's natural healing processes and immune system. Upon drinking this elixir, you regain @Damage[(5d6+12)[healing]] Hit Points and gain +2 item bonus to saving throws against diseases and poisons for 10 minutes.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Effect: Elixir of Life}</p>"
         },
+        "equipment->Coyote Cloak (Greater)": {
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.sls3pfkhgCbW723f]\n<p>This dusty coat is made of mangy brown-and-gray coyote fur. You gain a +2 item bonus to Survival checks. If you critically succeed at your Survival check to Subsist, you can feed four times as many additional creatures.</p>"
+        },
         "feat->Fast Recovery": {
           "rules": {
             "0": {
@@ -363,13 +361,6 @@
         },
         "feat->Attack of Opportunity": {
           "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.feats-srd.Item.NMWXHGWUcZGoLDKb]\nAttack of Opportunity"
-        },
-        "feat->Forager": {
-          "rules": {
-            "0": {
-              "text": "While using Survival to Subsist, if you roll any result worse than a success, you get a success. You can also provide subsistence living for multiple creatures."
-            }
-          }
         },
         "feat->Lightning Reflexes": {
           "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.classfeatures.Item.TUOeATt52P43r5W0]\nLightning Reflexes"
@@ -1145,7 +1136,7 @@
         },
         "action->Hunting Cry": {
           "name": "Hunting Cry",
-          "description": "<p>The thylacine growls, hisses, and bares its jaws in a frightening manner as it attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} a creature. It gains a +2 circumstance bonus to this Intimidation check, and the attempt is not penalized if the target can't understand the thylacine.</p>"
+          "description": "<p>The thylacine growls, hisses, and bares its jaws in a frightening manner as it attempts to [[/act demoralize options=hunting-cry]] a creature. It gains a +2 circumstance bonus to this Intimidation check, and the attempt is not penalized if the target can't understand the thylacine.</p>"
         },
         "action->Pounce": {
           "name": "Pounce",
@@ -2704,7 +2695,7 @@
         },
         "action->Intimidating Prowess": {
           "name": "Intimidating Prowess",
-          "description": "<p>Gedovius ignores the penalty for not sharing a language when he attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} a target.</p>"
+          "description": "<p>Gedovius ignores the penalty for not sharing a language when he attempts to [[/act demoralize]] a target.</p>"
         },
         "action->Rip and Rend": {
           "name": "Rip and Rend",
@@ -2935,7 +2926,7 @@
         },
         "action->Rhetorical Spell": {
           "name": "Rhetorical Spell",
-          "description": "<p>If the next action Grigori takes is to @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Cast a Spell}, he attempts a @Check[performance] check against all observers' Perception DCs. On a success, he hides his spellcasting as part of his oratory, and observers don't realize he's Casting a Spell.</p>"
+          "description": "<p>If the next action Grigori takes is to Cast a Spell, he attempts a @Check[performance|against:perception] check against all observers' Perception DCs. On a success, he hides his spellcasting as part of his oratory, and observers don't realize he's Casting a Spell.</p>"
         }
       }
     },
@@ -3196,7 +3187,7 @@
         },
         "action->Menace Prey": {
           "name": "Menace Prey",
-          "description": "<p>The hill giant butcher designates up to two creatures they can see and hear, or one they're Tracking, as their prey. The hill giant butcher gains a +2 circumstance bonus to Perception checks to @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Seek} the prey and to Intimidation checks to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} the prey. This effect lasts until the hill giant butcher uses Menace Prey again.</p>",
+          "description": "<p>The hill giant butcher designates up to two creatures they can see and hear, or one they're Tracking, as their prey. The hill giant butcher gains a +2 circumstance bonus to Perception checks to [[/act seek]] the prey and to Intimidation checks to [[/act demoralize]] the prey. This effect lasts until the hill giant butcher uses Menace Prey again.</p>",
           "rules": {
             "0": {
               "label": "Target of Menace Prey"
@@ -3338,11 +3329,11 @@
         },
         "action->Cunning": {
           "name": "Cunning",
-          "description": "<p>Horagnamon can use simple items as tools, such as poking a stick at an opening to tease out a piece of food. He's also quite adept at stealing objects. He can't use Thievery to Palm an Object, Disable a Device, or Pick a Lock, but he can use Thievery to @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Steal} light objects that he can carry in his beak or talons or to accomplish other relatively simple tasks.</p>"
+          "description": "<p>Horagnamon can use simple items as tools, such as poking a stick at an opening to tease out a piece of food. He's also quite adept at stealing objects. He can't use Thievery to @UUID[Compendium.pf2e.actionspf2e.Item.ijZ0DDFpMkWqaShd]{Palm an Object}, @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Disable a Device}, or @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Pick a Lock}, but he can use Thievery to [[/act steal]] light objects that he can carry in his beak or talons or to accomplish other relatively simple tasks.</p>"
         },
         "action->Death Throes": {
           "name": "Death Throes",
-          "description": "<p><strong>Trigger</strong> Horagnamon takes any damage or suffers a condition while Vordakai is using Familiar Farsight</p>\n<hr />\n<p><strong>Effect</strong> Horagnamon dies, then bursts into a @Template[emanation|distance:15]{30-foot-diameter} burst of feathers and seething black tendrils of smoke and energy. All creatures in this area must attempt a @Check[fortitude|dc:23|options:area-effect,damaging-effect] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes @Damage[3d10[void]|options:area-damage] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[6d10[void]|options:area-damage] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[12d10[void]|options:area-damage] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2}.</p>"
+          "description": "<p><strong>Trigger</strong> Horagnamon takes any damage or suffers a condition while Vordakai is using Familiar Farsight</p>\n<hr />\n<p><strong>Effect</strong> Horagnamon dies, then bursts into a @Template[emanation|distance:15]{30-foot-diameter} burst of feathers and seething black tendrils of smoke and energy. All creatures in this area must attempt a @Check[fortitude|dc:23|options:area-effect,damaging-effect,inflicts:drained] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes @Damage[3d10[void]|options:area-damage] damage.</p>\n<p><strong>Failure</strong> The creature takes @Damage[6d10[void]|options:area-damage] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}.</p>\n<p><strong>Critical Failure</strong> The creature takes @Damage[12d10[void]|options:area-damage] damage and becomes @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2}.</p>"
         }
       }
     },
@@ -3382,7 +3373,7 @@
         },
         "action->Twin Riposte": {
           "name": "Twin Riposte",
-          "description": "<p><strong>Trigger</strong> A creature within Ilora's reach critically fails a melee Strike against her</p>\n<p><strong>Requirements</strong> Ilora is benefiting from Twin Parry</p>\n<p><strong>Effect</strong> Ilora attempts a melee Strike or uses a @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm} action against the triggering opponent.</p>"
+          "description": "<p><strong>Trigger</strong> A creature within Ilora's reach critically fails a melee Strike against her</p>\n<p><strong>Requirements</strong> Ilora is benefiting from Twin Parry</p>\n<p><strong>Effect</strong> Ilora attempts a melee Strike or uses a [[/act disarm]] action against the triggering opponent.</p>"
         },
         "action->Nature's Edge": {
           "name": "Nature's Edge",
@@ -3653,7 +3644,7 @@
         },
         "action->Voice Imitation": {
           "name": "Voice Imitation",
-          "description": "<p>Irahkatu can mimic the sounds of a person in distress by attempting a Deception check to @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Lie}. Irahkatu has a +4 circumstance bonus to this check.</p>"
+          "description": "<p>Irahkatu can mimic the sounds of a person in distress by attempting a Deception check to [[/act lie options=voice-imitation]]. Irahkatu has a +4 circumstance bonus to this check.</p>"
         },
         "action->Disfigure": {
           "name": "Disfigure",
@@ -3765,7 +3756,7 @@
         },
         "action->Aldori Riposte": {
           "name": "Aldori Riposte",
-          "description": "<p><strong>Requirements</strong> Jamandi is benefiting from Aldori Parry</p>\n<p><strong>Trigger</strong> An opponent within Jamandi's reach critically fails a Strike against her</p>\n<p><strong>Effect</strong> Jamandi ripostes with her sword and makes a melee Strike or uses a @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm} action against the triggering opponent.</p>"
+          "description": "<p><strong>Requirements</strong> Jamandi is benefiting from Aldori Parry</p>\n<p><strong>Trigger</strong> An opponent within Jamandi's reach critically fails a Strike against her</p>\n<p><strong>Effect</strong> Jamandi ripostes with her sword and makes a melee Strike or uses a [[/act disarm]] action against the triggering opponent.</p>"
         },
         "action->Saving Slash": {
           "name": "Saving Slash",
@@ -3773,7 +3764,7 @@
         },
         "action->Unnerving Prowess": {
           "name": "Unnerving Prowess",
-          "description": "<p><strong>Trigger</strong> Jamandi critically succeeds at a Strike or @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm} with her sword</p>\n<p><strong>Effect</strong> Jamandi attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} the creature she struck or disarmed; this Demoralize attempt does not have the auditory trait, nor does she take a penalty to the check if the target doesn't understand her language.</p>"
+          "description": "<p><strong>Trigger</strong> Jamandi critically succeeds at a Strike or [[/act disarm]] with her sword</p>\n<p><strong>Effect</strong> Jamandi attempts to [[/act demoralize]] the creature she struck or disarmed; this Demoralize attempt does not have the auditory trait, nor does she take a penalty to the check if the target doesn't understand her language.</p>"
         },
         "lore->Restov Lore": {
           "name": "Restov Lore"
@@ -4244,27 +4235,23 @@
         "strike-melee->Tail": {
           "name": "Tail"
         },
-        "strike-ranged->Trident": [
-          {
-            "name": "Trident",
-            "id": "cpFEKCq7CWkJ3qrw"
-          },
-          {
-            "name": "Trident",
-            "id": "4bbZ6NaZSeW5sE1f"
-          }
-        ],
+        "strike-melee->Trident": {
+          "name": "Trident"
+        },
+        "strike-ranged->Trident": {
+          "name": "Trident"
+        },
         "action->Righteous Certainty": {
           "name": "Righteous Certainty",
-          "description": "<p>Whenever Vesket becomes frightened, he reduces the condition value by 1. If Vesket ever realizes the spirit of Stisshak is actually a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.KgJq51AeYrENo3Db]{Will-o'-Wisp}, he loses this ability.</p>"
+          "description": "<p>Whenever Vesket becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened}, he reduces the condition value by 1. If Vesket ever realizes the spirit of Stisshak is actually a @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.KgJq51AeYrENo3Db]{Will-o'-Wisp}, he loses this ability.</p>"
         },
         "action->Trident Twist": {
           "name": "Trident Twist",
-          "description": "<p><strong>Requirements</strong> Vesket is wielding a trident</p>\n<p><strong>Effect</strong> Vesket attempts to @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm} a foe. If he critically succeeds, he makes a trident melee Strike against the disarmed foe, using the same multiple attack penalty as the Disarm attempt. The trident Strike does not count toward his multiple attack penalty.</p>"
+          "description": "<p><strong>Requirements</strong> Vesket is wielding a trident</p>\n<p><strong>Effect</strong> Vesket attempts to [[/act disarm]] a foe. If he critically succeeds, he makes a trident melee Strike against the disarmed foe, using the same multiple attack penalty as the Disarm attempt. The trident Strike does not count toward his multiple attack penalty.</p>"
         },
         "action->Triumphant Roar": {
           "name": "Triumphant Roar",
-          "description": "<p><strong>Requirements</strong> Vesket's last action reduced a foe to 0 Hit Points</p>\n<p><strong>Effect</strong> Vesket attempts an Intimidation check to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} up to four foes within 30 feet. For each success, he gains 4 temporary Hit Points (8 on a critical success) that last for 10 minutes.</p>"
+          "description": "<p><strong>Requirements</strong> Vesket's last action reduced a foe to 0 Hit Points</p>\n<p><strong>Effect</strong> Vesket attempts an Intimidation check to [[/act demoralize]] up to four foes within @Template[emanation|distance:30]{30 feet}. For each success, he gains 4 temporary Hit Points (8 on a critical success) that last for 10 minutes.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.0VaOlxW1dtOiGY9F]{Effect: Triumphant Roar}</p>"
         }
       }
     },
@@ -6479,7 +6466,7 @@
         },
         "action->Damsel Act": {
           "name": "Damsel Act",
-          "description": "<p><strong>Trigger</strong> A critical hit is scored against Lady Quintessa</p>\n<p><strong>Effect</strong> Lady Quintessa exaggerates the impact of the blow, attempting to trick her foes into underestimating her as weak and frail. She makes a @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Feint} attempt against the triggering creature. If she successfully performs her Damsel Act while she has an inspire courage composition active, the duration of that composition increases by 1 round.</p>"
+          "description": "<p><strong>Trigger</strong> A critical hit is scored against Lady Quintessa</p>\n<p><strong>Effect</strong> Lady Quintessa exaggerates the impact of the blow, attempting to trick her foes into underestimating her as weak and frail. She makes a [[/act feint]] attempt against the triggering creature. If she successfully performs her Damsel Act while she has an inspire courage composition active, the duration of that composition increases by 1 round.</p>"
         },
         "action->Quickened Casting": {
           "name": "Quickened Casting",
@@ -8066,7 +8053,7 @@
         },
         "action->Hunting Cry": {
           "name": "Hunting Cry",
-          "description": "<p>The thylacine growls, hisses, and bares its jaws in a frightening manner as it attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} a creature. It gains a +2 circumstance bonus to this Intimidation check, and the attempt is not penalized if the target can't understand the thylacine.</p>"
+          "description": "<p>The thylacine growls, hisses, and bares its jaws in a frightening manner as it attempts to [[/act demoralize options=hunting-cry]] a creature. It gains a +2 circumstance bonus to this Intimidation check, and the attempt is not penalized if the target can't understand the thylacine.</p>"
         }
       }
     },
@@ -8238,11 +8225,11 @@
         },
         "action->Ripping Disarm": {
           "name": "Ripping Disarm",
-          "description": "<p><strong>Trigger</strong> A creature rolls a critical failure on a melee weapon Strike against the Tree that Weepos</p>\n<hr />\n<p><strong>Effect</strong> The Tree that Weeps attempts to @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm} the creature.</p>"
+          "description": "<p><strong>Trigger</strong> A creature rolls a critical failure on a melee weapon Strike against the Tree that Weepos</p>\n<hr />\n<p><strong>Effect</strong> The Tree that Weeps attempts to [[/act disarm]] the creature.</p>"
         },
         "action->Weeping Aura": {
           "name": "Weeping Aura",
-          "description": "<p>30 feet.</p>\n<p><strong>Requirements</strong> The Tree that Weeps isn't using Dead Tree</p>\n<p><strong>Effect</strong> A creature that begins its turn in the aura is potentially overwhelmed with despair and must attempt a @Check[will|dc:40] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune for 1 hour.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} for 1 round by despair, and then @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} after recovering from paralysis.</p>\n<p><strong>Critical Failure</strong> As failure, but the paralysis doesn't end automatically. A character can attempt a new Will save to end the paralysis at the end of their turn; the DC is reduced by 1 each turn that passes.</p>"
+          "description": "<p>30 feet.</p>\n<p><strong>Requirements</strong> The Tree that Weeps isn't using Dead Tree</p>\n<p><strong>Effect</strong> A creature that begins its turn in the aura is potentially overwhelmed with despair and must attempt a @Check[will|dc:40|options:area-effect,inflicts:sickened,inflicts:paralyzed] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature is unaffected and is temporarily immune for 1 hour.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} for 1 round by despair, and then @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} after recovering from paralysis.</p>\n<p><strong>Critical Failure</strong> As failure, but the paralysis doesn't end automatically. A character can attempt a new Will save to end the paralysis at the end of their turn; the DC is reduced by 1 each turn that passes.</p>"
         },
         "action->Dead Tree": {
           "name": "Dead Tree",
@@ -8562,7 +8549,7 @@
         },
         "action->Sound Imitation": {
           "name": "Sound Imitation",
-          "description": "<p>A green hag who succeeds at a Deception check to Lie can mimic the sounds of any animal found near her lair. She has a +4 circumstance bonus to this check.</p>"
+          "description": "<p>A green hag who succeeds at a Deception check to [[/act lie options=sound-imitation]] can mimic the sounds of any animal found near her lair. She has a +4 circumstance bonus to this check.</p>"
         },
         "action->Betraying Touch": {
           "name": "Betraying Touch",
@@ -8581,7 +8568,7 @@
         },
         "action->Unsettling Revelation": {
           "name": "Unsettling Revelation",
-          "description": "<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Trigger</strong> Tulvak uses Change Shape to assume her natural shape</p>\n<p><strong>Effect</strong> Tulvak's transformation into her true form is particularly revolting and can sicken those who aren't prepared for it. All creatures within 30 feet of Tulvak when she takes this reaction must attempt a @Check[will|dc:30] save or become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure).</p>"
+          "description": "<p><strong>Frequency</strong> once per hour</p>\n<p><strong>Trigger</strong> Tulvak uses Change Shape to assume her natural shape</p>\n<p><strong>Effect</strong> Tulvak's transformation into her true form is particularly revolting and can sicken those who aren't prepared for it. All creatures within @Template[emanation|distance:30]{30 feet} of Tulvak when she takes this reaction must attempt a @Check[will|dc:30|options:area-effect,inflicts:sickened] save or become @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure).</p>"
         }
       }
     },
@@ -9123,11 +9110,11 @@
         },
         "action->Meddling Tail": {
           "name": "Meddling Tail",
-          "description": "<p><strong>Trigger</strong> The whimwyrm damages a creature with its whiplashing tail Strike</p>\n<p><strong>Effect</strong> The whimwyrm can attempt to @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Disarm}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Shove}, or @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Trip} the damaged creature.</p>"
+          "description": "<p><strong>Trigger</strong> The whimwyrm damages a creature with its whiplashing tail Strike</p>\n<p><strong>Effect</strong> The whimwyrm can attempt to [[/act disarm]], [[/act shove]], or [[/act trip]] the damaged creature.</p>"
         },
         "action->Mind-Numbing Breath": {
           "name": "Mind-Numbing Breath",
-          "description": "<p>The whimwyrm exhales a @Template[cone|distance:40] of sparkling magenta mist. Creatures within the area must attempt a @Check[will|dc:38|options:area-effect,damaging-effect] save as their minds are overwhelmed by a sudden riot of false (and typically unpleasant) memories, taking @Damage[10d12[mental]|options:area-damage] damage depending on their save. The whimwyrm can't use mind-numbing breath for [[/gmr 1d4 #Recharge Mind-Numbing Breath]]{1d4 rounds}.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature becomes outlined in sparkling dust, negating any @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibility} it has in effect for 1 round and takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage, and its invisibility is negated for 2 rounds.</p>\n<p><strong>Failure</strong> The creature takes full damage, is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 minute, and its invisibility is negated for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round, dazzled for 1 minute, and its invisibility is negated for 1 minute.</p>"
+          "description": "<p>The whimwyrm exhales a @Template[cone|distance:40] of sparkling magenta mist. Creatures within the area must attempt a @Check[will|dc:38|options:area-effect,damaging-effect] save as their minds are overwhelmed by a sudden riot of false (and typically unpleasant) memories, taking @Damage[10d12[mental]|options:area-damage] damage depending on their save. The whimwyrm can't use mind-numbing breath for [[/gmr 1d4 #Recharge Mind-Numbing Breath]]{1d4 rounds}.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature becomes outlined in sparkling dust, negating any invisibility it has in effect for 1 round and takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage, and its invisibility is negated for 2 rounds.</p>\n<p><strong>Failure</strong> The creature takes full damage, is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 minute, and its invisibility is negated for 1 minute.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage, is @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round, dazzled for 1 minute, and its invisibility is negated for 1 minute.</p>"
         }
       }
     },

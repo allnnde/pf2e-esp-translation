@@ -632,7 +632,7 @@
         },
         "action->Agonizing Wail": {
           "name": "Agonizing Wail",
-          "description": "<p>The binumir unleashes a distressing cry that fills others with wrenching sadness. Creatures within 30 feet must attempt a @Check[will|dc:17] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected and is temporarily immune to Agonizing Wail for 1 minute.</p>\n<p><strong>Success</strong> The target can't use reactions for 1 round.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions for 1 minute as it sobs uncontrollably. It can attempt a new Will save to end the effect at the end of each of its turns.</p>\n<p><strong>Critical Failure</strong> As failure, but the target can't make saves to end the effect.</p>"
+          "description": "<p>The binumir unleashes a distressing cry that fills others with wrenching sadness. Creatures within 30 feet must attempt a @Check[will|dc:17|options:inflicts:slowed] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected and is temporarily immune to Agonizing Wail for 1 minute.</p>\n<p><strong>Success</strong> The target can't use reactions for 1 round.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions for 1 minute as it sobs uncontrollably. It can attempt a new Will save to end the effect at the end of each of its turns.</p>\n<p><strong>Critical Failure</strong> As failure, but the target can't make saves to end the effect.</p>"
         },
         "action->Dual Assault": {
           "name": "Dual Assault",
@@ -1562,7 +1562,7 @@
         },
         "action->Grasping Bites": {
           "name": "Grasping Bites",
-          "description": "<p>The cobbleswarm attempts an @Check[athletics] check and compares the result to the Fortitude DC of all creatures in its space.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and takes @Damage[1d6[bludgeoning]] damage, and is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by the cobbleswarm until the end of the cobbleswarm's next turn.</p>\n<p><strong>Success</strong> The creature falls prone, and is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the cobbleswarm until the creature until the end of the cobbleswarm's next turn.</p>"
+          "description": "<p>The cobbleswarm attempts an @Check[athletics|options:inflicts:prone,inflicts:grabbed,inflicts:restrained] check and compares the result to the Fortitude DC of all creatures in its space.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and takes @Damage[1d6[bludgeoning]] damage, and is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by the cobbleswarm until the end of the cobbleswarm's next turn.</p>\n<p><strong>Success</strong> The creature falls prone, and is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the cobbleswarm until the creature until the end of the cobbleswarm's next turn.</p>"
         },
         "action->Pummeling Assault": {
           "name": "Pummeling Assault",
@@ -2060,7 +2060,7 @@
       "items": {
         "action->Explosion": {
           "name": "Explosion",
-          "description": "<p><strong>Trigger</strong> A creature opens the northern door without first disabling the trip wire</p>\n<hr />\n<p><strong>Effect</strong> The statue explodes, spraying shrapnel to the west in a @Template[cone|distance:5] and dealing @Damage[(1d10+7)[piercing],1d10[fire]]{1d10+7 piercing and 1d10 fire} damage to all creatures in the affected area (@Check[reflex|dc:18|basic] save).</p>"
+          "description": "<p><strong>Trigger</strong> A creature opens the northern door without first disabling the trip wire</p>\n<hr />\n<p><strong>Effect</strong> The statue explodes, spraying shrapnel to the west in a @Template[cone|distance:5] and dealing @Damage[(1d10+7)[piercing],1d10[fire]|options:area-damage]{1d10+7 piercing and 1d10 fire} damage to all creatures in the affected area (@Check[reflex|dc:18|basic|options:area-effect] save).</p>"
         }
       }
     },
@@ -2071,7 +2071,7 @@
       "items": {
         "action->Explode": {
           "name": "Explode",
-          "description": "<p><strong>Trigger</strong> 4 rounds pass after the agents' arrival without anyone smothering them</p>\n<hr />\n<p><strong>Effect</strong> The barrels explode, dealing @Damage[(3d6+8)[fire]] damage to everything within a 20-foot radius (@Check[reflex|dc:20|basic|traits:fire] save).</p>"
+          "description": "<p><strong>Trigger</strong> 4 rounds pass after the agents' arrival without anyone smothering them</p>\n<hr />\n<p><strong>Effect</strong> The barrels explode, dealing @Damage[(3d6+8)[fire]|options:area-damage] damage to everything within a 20-foot radius (@Check[reflex|dc:20|basic|traits:fire|options:area-effect] save).</p>"
         }
       }
     },
@@ -5528,7 +5528,7 @@
         },
         "action->Enshroud": {
           "name": "Enshroud",
-          "description": "<p><strong>Requirements</strong> The shredskin is grabbing a creature</p>\n<hr />\n<p><strong>Effect</strong> The shredskin attempts to pin the creature and wrap itself around the creature like a shirt. The shredskin rolls an @Check[athletics|against:fortitude] check against the creature's Fortitude DC.</p>\n<p>On a success, the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} and the shredskin can take control of the creature as if using Control Body.</p>\n<p>At the start of its turn, the shredskin can automatically Constrict the enshrouded creature as a free action.</p>\n<p>An enshrouded creature can attempt a [[/act escape dc=16]] check to break free ([[/act escape dc=18]] if the shredskin critically succeeded its Athletics check to Enshroud).</p>"
+          "description": "<p><strong>Requirements</strong> The shredskin is grabbing a creature</p>\n<hr />\n<p><strong>Effect</strong> The shredskin attempts to pin the creature and wrap itself around the creature like a shirt. The shredskin rolls an @Check[athletics|against:fortitude|options:inflicts:restrained] check against the creature's Fortitude DC.</p>\n<p>On a success, the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} and the shredskin can take control of the creature as if using Control Body.</p>\n<p>At the start of its turn, the shredskin can automatically Constrict the enshrouded creature as a free action.</p>\n<p>An enshrouded creature can attempt a [[/act escape dc=16]] check to break free ([[/act escape dc=18]] if the shredskin critically succeeded its Athletics check to Enshroud).</p>"
         }
       }
     },
@@ -6398,7 +6398,7 @@
         },
         "action->Shriek": {
           "name": "Shriek",
-          "description": "<p>The vargouille shrieks, its scream so terrible that all non-vargouilles within 60 feet must succeed at a @Check[fortitude|dc:16] save or be @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} for 3 rounds.</p>\n<p>The effect ends early for a creature if the vargouille moves out of sight, moves farther than 60 feet from the creature, or attacks the creature with its fangs.</p>\n<p>After attempting its save, a creature is immune to that particular vargouille's Shriek for 24 hours.</p>"
+          "description": "<p>The vargouille shrieks, its scream so terrible that all non-vargouilles within 60 feet must succeed at a @Check[fortitude|dc:16|options:inflicts:paralyzed] save or be @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} for 3 rounds.</p>\n<p>The effect ends early for a creature if the vargouille moves out of sight, moves farther than 60 feet from the creature, or attacks the creature with its fangs.</p>\n<p>After attempting its save, a creature is immune to that particular vargouille's Shriek for 24 hours.</p>"
         },
         "action->Vargouille Transformation": {
           "name": "Vargouille Transformation",
@@ -6859,7 +6859,7 @@
         },
         "action->Go for the Eyes": {
           "name": "Go for the Eyes",
-          "description": "<p>The zrukbat flies up to its Speed and makes a claw Strike at the end of its move.</p>\n<p>If the claw attack hits, the target must succeed on a @Check[fortitude|dc:15] saving throw or be @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round (or blinded for 1 minute on a critical failure). If the Strike was a critical hit, the target's save result is one degree of success worse.</p>"
+          "description": "<p>The zrukbat flies up to its Speed and makes a claw Strike at the end of its move.</p>\n<p>If the claw attack hits, the target must succeed on a @Check[fortitude|dc:15|options:inflicts:blinded] saving throw or be @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round (or blinded for 1 minute on a critical failure). If the Strike was a critical hit, the target's save result is one degree of success worse.</p>"
         }
       }
     }
