@@ -154,11 +154,11 @@
         },
         "action->Boil Alive": {
           "name": "Boil Alive",
-          "description": "<p><strong>Requirements</strong> The bannik is in their bound bath</p>\n<hr />\n<p><strong>Effect</strong> The bannik conjures a plume of superheated steam in a @Template[type:burst|distance:10] within 20 feet. Each creature in the area takes @Damage[6d6[fire]|options:area-damage] damage (@Check[reflex|dc:22|basic] save). The bannik can't use Boil Alive again for [[/gmr 1d4 #Recharge Boil Alive]]{1d4 rounds}.</p>"
+          "description": "<p><strong>Requirements</strong> The bannik is in their bound bath</p>\n<hr />\n<p><strong>Effect</strong> The bannik conjures a plume of superheated steam in a @Template[burst|distance:10] within 20 feet. Each creature in the area takes @Damage[6d6[fire]|options:area-damage] damage (@Check[reflex|dc:22|basic|options:area-effect] save). The bannik can't use Boil Alive again for [[/gmr 1d4 #Recharge Boil Alive]]{1d4 rounds}.</p>"
         },
         "action->Master of the Bath": {
           "name": "Master of the Bath",
-          "description": "<p>A bannik's bathhouse never encounters random accidents, and any mortal that bathes there receives a +2 status bonus to Fortitude saves against disease for 1 week. An unfriendly bannik can invert their blessing—bathers take a –2 status penalty instead. A bannik must spend a week in a place before these benefits occur.</p>"
+          "description": "<p>A bannik's bathhouse never encounters random accidents, and any mortal that bathes there receives a +2 status bonus to Fortitude saves against disease for 1 week. An unfriendly bannik can invert their blessing—bathers take a –2 status penalty instead. A bannik must spend a week in a place before these benefits occur.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.g6RKyz0OLjC09AP0]{Effect: Master of the Bath}</p>"
         },
         "action->Shy": {
           "name": "Shy",
@@ -406,7 +406,7 @@
         },
         "action->Hypnotic Colors": {
           "name": "Hypnotic Colors",
-          "description": "<p>The choxani swirls the patterns on their skin, mesmerizing onlookers. Each creature in a @Template[type:emanation|distance:15] must succeed at a @Check[will|dc:20] save or be @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} by the choxani for 1 minute or until they take damage, whichever comes first.</p>"
+          "description": "<p>The choxani swirls the patterns on their skin, mesmerizing onlookers. Each creature in a @Template[emanation|distance:15] must succeed at a @Check[will|dc:20|options:area-effect,inflicts:fascinated] save or be @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} by the choxani for 1 minute or until they take damage, whichever comes first.</p>"
         }
       }
     },
@@ -548,7 +548,7 @@
         },
         "action->Bash Back": {
           "name": "Bash Back",
-          "description": "<p>The faun instigator throws their weight into their opponent. They attempt a melee Strike, which gains @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.6l7e7CHQLESlI57U]{Improved Push }10 feet. Regardless of the result of the Strike, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the start of the instigator's next turn.</p>"
+          "description": "<p>The faun instigator throws their weight into their opponent. They attempt a melee Strike, which gains @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.6l7e7CHQLESlI57U]{Improved Push} 10 feet. Regardless of the result of the Strike, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the start of the instigator's next turn.</p>"
         },
         "action->Push 5 feet": {
           "name": "Push 5 feet"
@@ -763,7 +763,7 @@
         },
         "action->Final Jape": {
           "name": "Final Jape",
-          "description": "<p>When the gathlain dies, their wings explode into a cloud of toxic mist. Each creature within a @Template[type:emanation|distance:5] takes @Damage[2d6[poison]|options:area-damage] damage (@Check[fortitude|dc:17|basic] save).</p>"
+          "description": "<p>When the gathlain dies, their wings explode into a cloud of toxic mist. Each creature within a @Template[emanation|distance:5] takes @Damage[2d6[poison]|options:area-damage] damage (@Check[fortitude|dc:17|basic|options:area-effect] save).</p>"
         },
         "action->Forest Passage": {
           "name": "Forest Passage",
@@ -771,7 +771,7 @@
         },
         "action->Rootbound": {
           "name": "Rootbound",
-          "description": "<p><strong>Requirements</strong> The gathlain isn't using their wings to fly</p>\n<hr />\n<p><strong>Effect</strong> The gathlain sprouts woody roots from the tips of their wings that bind an adjacent creature's limbs. The target must succeed at a @Check[fortitude|dc:17] save or be @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the gathlain's wing-tip vines until the start of the gathlain's next turn.</p>"
+          "description": "<p><strong>Requirements</strong> The gathlain isn't using their wings to fly</p>\n<hr />\n<p><strong>Effect</strong> The gathlain sprouts woody roots from the tips of their wings that bind an adjacent creature's limbs. The target must succeed at a @Check[fortitude|dc:17|options:inflicts:grabbed] save or be @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the gathlain's wing-tip vines until the start of the gathlain's next turn.</p>"
         },
         "lore->Forest Lore": {
           "name": "Forest Lore"
@@ -1025,6 +1025,7 @@
     "House Spirit Mob": {
       "name": "House Spirit Mob",
       "publicNotes": "<p>Even the smallest house spirits can band together against a threat to the home.</p>\n<hr />\n<p>House spirits are a collection of fey who live among peasants and poor rural folk. They hide themselves from mortal eyes—hence why they're so commonly called \"spirits\"—but their presence is always felt. Given suitable respect, these house fey take a decidedly parental interest in the mortals they live with, doing all manner of work around the household. They cook, they clean, they sweep, they chop wood, they care for animals, they tend the stove. If disrespected, however, they becomes a veritable plague of ill will.</p>",
+      "senses": "tremorsense (imprecise) within their entire bound area (home, granary, bath, and so on)",
       "skillSpecialStealth": {
         "0": {
           "label": "within their bound area"
@@ -1044,11 +1045,11 @@
         },
         "action->Swarming Blows": {
           "name": "Swarming Blows",
-          "description": "<p>Each enemy in the mob's space takes @Damage[3d6[bludgeoning]] damage (@Check[reflex|dc:24|basic] save).</p>"
+          "description": "<p>Each enemy in the mob's space takes @Damage[3d6[bludgeoning]|options:area-damage] damage (@Check[reflex|dc:24|basic|options:area-effect] save).</p>"
         },
         "action->Tragic Accident": {
           "name": "Tragic Accident",
-          "description": "<p>Combining powers, the mob creates a horrific accident, dealing @Damage[5d10[untyped]|options:area-damage] damage in a @Template[type:burst|distance:10] or @Template[type:line|distance:20] within their bound area (@Check[reflex|dc:24|basic] save). The area becomes difficult terrain for 1 minute, and the damage is most often bludgeoning. The mob can't use Tragic Accident again for [[/gmr 1d4 #Recharge Tragic Accident]]{1d4 rounds}.</p>"
+          "description": "<p>Combining powers, the mob creates a horrific accident, dealing @Damage[5d10[untyped]|options:area-damage] damage in a @Template[burst|distance:10] or @Template[line|distance:20] within their bound area (@Check[reflex|dc:24|basic|options:area-effect] save). The area becomes difficult terrain for 1 minute, and the damage is most often bludgeoning. The mob can't use Tragic Accident again for [[/gmr 1d4 #Recharge Tragic Accident]]{1d4 rounds}.</p>"
         },
         "lore->Household Lore": {
           "name": "Household Lore"
@@ -1105,7 +1106,7 @@
         },
         "action->Better to See You With": {
           "name": "Better to See You With",
-          "description": "<p>The wolf's keen sense of sight can see through both mundane and magical hindrances when they have their sights set on their prey. The wolf ignores their prey's concealment if they're visible. If their prey is invisible, the wolf treats their invisibility as concealment instead.</p>"
+          "description": "<p>The wolf's keen sense of sight can see through both mundane and magical hindrances when they have their sights set on their prey. The wolf ignores their prey's @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealment} if they're visible. If their prey is @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible}, the wolf treats their invisibility as concealment instead.</p>"
         },
         "action->Ferocity": {
           "name": "Ferocity"
@@ -2285,8 +2286,8 @@
         "spellcastingEntry->Primal Innate Spells": {
           "name": "Primal Innate Spells"
         },
-        "spell->Control Weather (Doesn't require secondary casters)": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.XkDCzMIyc0YOjw05]\nControl Weather (Doesn't require secondary casters)"
+        "spell->Control Weather (Doesn't Require Secondary Casters)": {
+          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.XkDCzMIyc0YOjw05]\nControl Weather (Doesn't Require Secondary Casters)"
         },
         "strike-melee->Trunk": {
           "name": "Trunk"
@@ -2305,22 +2306,22 @@
         },
         "action->Planar Acclimation": {
           "name": "Planar Acclimation",
-          "description": "<p>The sard treats the plane it is located on as its home plane.</p>"
+          "description": "<p>The sard treats the plane it's located on as its home plane.</p>"
         },
         "action->+1 Status to All Saves vs. Magic": {
           "name": "+1 Status to All Saves vs. Magic"
         },
         "action->Splintering Death": {
           "name": "Splintering Death",
-          "description": "<p>When the sard dies, its body explodes in a @Template[emanation|distance:30]. All creatures in the area take @Damage[10d6[electricity],10d6[piercing]|options:area-damage]{10d6 electricity damage and 10d6 piercing damage} (@Check[reflex|dc:43|basic|options:area-effect] save). Any creature that takes piercing damage is also exposed to sard venom.</p>"
+          "description": "<p>When the sard dies, their body explodes in a @Template[emanation|distance:30]. All creatures in the area take @Damage[10d6[electricity],10d6[piercing]|options:area-damage] damage (@Check[reflex|dc:43|basic|options:area-effect] save). Any creature that takes piercing damage is also exposed to sard venom.</p>"
         },
         "action->Lightning-Struck Curse": {
           "name": "Lightning-Struck Curse",
-          "description": "<p><strong>Trigger</strong> The sard is about to damage a creature that has electricity resistance</p>\n<hr />\n<p><strong>Effect</strong> An instant before the target takes the electricity damage from the triggering event, the sard's electrical sparks glow red. The target must succeed at a @Check[will|dc:41] save or lose any electricity resistance it has until this curse is lifted.</p>"
+          "description": "<p><strong>Trigger</strong> The sard is about to damage a creature that has electricity resistance</p>\n<hr />\n<p><strong>Effect</strong> An instant before the target takes the electricity damage from the triggering event, the sard's electrical sparks glow red. The target must succeed at a @Check[will|dc:41] save or lose any electricity resistance it has until this curse is lifted.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.45pn7PaclxJSyQJ8]{Effect: Lightning-Struck Curse}</p>"
         },
         "action->Sard Venom": {
           "name": "Sard Venom",
-          "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:41]</p>\n<p><strong>Maximum Duration</strong> 10 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d6[electricity],2d6[poison]] damage, and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[electricity],3d6[poison]] damage, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[electricity],4d6[poison]] damage, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2}, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} (1 round)</p>"
+          "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:41]</p>\n<hr />\n<p><strong>Maximum Duration</strong> 10 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d6[electricity],2d6[poison]] damage, and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d6[electricity],3d6[poison]] damage, clumsy 2, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[4d6[electricity],4d6[poison]] damage, clumsy 2, and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 2} (1 round)</p>"
         },
         "action->Thorn Volley": {
           "name": "Thorn Volley",
@@ -2376,7 +2377,7 @@
         },
         "action->Strum the Lyre": {
           "name": "Strum the Lyre",
-          "description": "<p><strong>Requirements</strong> The seilenos is holding a musical instrument</p>\n<hr />\n<p><strong>Effect</strong> The seilenos prances about while playing a melody infused with enchanting primal magic. The seilenos Casts charm, fear, sleep, or suggestion, expending the spell normally. A spell cast this way gains the auditory trait and targets all creatures in a @Template[type:emanation|distance:60] instead of its usual targets. A creature that succeeds at its Will save against any spell cast this way becomes temporarily immune to all spells cast with Strum the Lyre for 1 minute.</p>"
+          "description": "<p><strong>Requirements</strong> The seilenos is holding a musical instrument</p>\n<hr />\n<p><strong>Effect</strong> The seilenos prances about while playing a melody infused with enchanting primal magic. The seilenos Casts @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Charm}, @UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{Fear}, @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sleep}, or @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Suggestion}, expending the spell normally. A spell cast this way gains the auditory trait and targets all creatures in a @Template[emanation|distance:60] instead of its usual targets. A creature that succeeds at its Will save against any spell cast this way becomes temporarily immune to all spells cast with Strum the Lyre for 1 minute.</p>"
         }
       }
     },
@@ -2705,7 +2706,7 @@
         },
         "action->Feywrath Blade": {
           "name": "Feywrath Blade",
-          "description": "<p>A sprilbrahn wields a powerful scythe known as a feywrath blade. In the sprilbrahn's hands only, this weapon functions as a +3 major striking vorpal scythe with the reach trait. The sprilbrahn can recall the blade to their hand at any time by using a single action, which has the concentrate trait. If the weapon is destroyed, the sprilbrahn can spend 1 hour during their daily preparations to plant a single seed and regrow their personal feywrath blade. When a sprilbrahn dies, their feywrath blade immediately crumbles into petals and is destroyed.</p>"
+          "description": "<p>A sprilbrahn wields a powerful scythe known as a <em>feywrath blade</em>. In the sprilbrahn's hands only, this weapon functions as a <em>+3 major striking vorpal scythe</em> with the reach trait. The sprilbrahn can recall the blade to their hand at any time by using a single action, which has the concentrate trait. If the weapon is destroyed, the sprilbrahn can spend 1 hour during their daily preparations to plant a single seed and regrow their personal <em>feywrath blade</em>. When a sprilbrahn dies, their <em>feywrath blade</em> immediately crumbles into petals and is destroyed.</p>"
         },
         "action->Petalsight": {
           "name": "Petalsight",
@@ -2724,7 +2725,7 @@
         },
         "action->Reap the Treacherous": {
           "name": "Reap the Treacherous",
-          "description": "<p>The sprilbrahn Flies up to its fly Speed and makes two feywrath blade Strikes at any point during that movement. Each Strike must target a different creature. The attacks take the normal multiple attack penalty.</p>"
+          "description": "<p>The sprilbrahn Flies up to its fly Speed and makes two <em>feywrath blade</em> Strikes at any point during that movement. Each Strike must target a different creature. The attacks take the normal multiple attack penalty.</p>"
         },
         "action->Improved Push": {
           "name": "Improved Push"
