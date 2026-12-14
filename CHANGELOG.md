@@ -1,3 +1,13 @@
+# [6.54.0](https://github.com/allnnde/pf2e-esp-translation/compare/v6.53.0...v6.54.0) (2026-12-14)
+
+
+### Features
+
+* update translation sources from stable PF2e release ([4e9d1bd](https://github.com/allnnde/pf2e-esp-translation/commit/4e9d1bd0c6e3117ebe7275f64ac8248e64f3fcd4))
+* update translation sources from stable PF2e release ([7c9b46d](https://github.com/allnnde/pf2e-esp-translation/commit/7c9b46d0463e2edeb01be3a1329984a86e24e9b9))
+
+
+
 # [6.53.0](https://github.com/allnnde/pf2e-esp-translation/compare/v6.52.0...v6.53.0) (2026-11-20)
 
 
@@ -27,15 +37,6 @@
 
 
 ## [6.50.1](https://github.com/allnnde/pf2e-esp-translation/compare/v6.50.0...v6.50.1) (2026-10-17)
-
-
-
-# [6.50.0](https://github.com/allnnde/pf2e-esp-translation/compare/v6.49.1...v6.50.0) (2026-10-17)
-
-
-### Features
-
-* update translation sources from stable PF2e release ([9f105f7](https://github.com/allnnde/pf2e-esp-translation/commit/9f105f72eef5619b071930c8aaa8d1f307b972c2))
 
 
 
